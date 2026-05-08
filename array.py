@@ -1,4 +1,3 @@
-# Array input/output program. Max elements: 15
 arr = list()
 n = int(input("Enter number of elements (max 15): "))
 if n > 15:
